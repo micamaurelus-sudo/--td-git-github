@@ -1,4 +1,4 @@
 # Événements
 
-- Atelier Git : date à définir
-- Atelier GitHub : date à définir
+- Atelier Git : date à confirmer par le club
+- Atelier GitHub : date à confirmer par le club
